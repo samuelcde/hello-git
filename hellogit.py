@@ -1,2 +1,2 @@
-print ("Ahora estpy cambiando el fichero")
+print ("New hello GitHub")
 print("¿que tal el curso")
